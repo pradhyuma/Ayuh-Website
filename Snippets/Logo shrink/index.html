@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AYUH FARMS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="nav">
+    <div class="items-left">
+      <a href="#">services</a>
+      <a href="#">rooms</a>
+    </div>
+    <div class="items-right">
+      <a href="#">booking</a>
+      <a href="#">contact</a>
+    </div>
+  </div>
+  <div class="logo-container">
+    <h1 class="logo">AYUH FARMS</h1>
+  </div>
+  <div class="container"></div>
+  <div class="content">
+    <img src="C:/Users/prady/OneDrive/Desktop/Enhanced_1.1.jpg" alt="pageimg" />
+  </div>
+  <script src="script.js"></script>
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
+    ScrollTrigger.create({
+        animation: gsap.from(".logo",{
+            y: "50vh",
+            scale: 6,
+            yPercent: -50,
+        }),
+        scrub: true,
+        trigger: ".content",
+        start: "top bottom",
+        endTrigger: ".content",
+        end: "top center",
+    });
+  </script>
+
+
+</body>
+</html>
